@@ -1,6 +1,6 @@
 # TASK-0001 — Chat 1
 
-Through turn 9.
+Through turn 14.
 
 ## Chat 1, turn 1
 
@@ -239,3 +239,132 @@ Through turn 9.
     - **Email:** `31896879+VanderploegAttila@users.noreply.github.com`
 
     [Private feedback and clarification omitted.]
+
+## Chat 1, turn 10
+
+2026-12-23T20:20:06Z to 2026-12-23T20:22:01Z (completed)
+
+**You**
+
+    [Private feedback omitted.] Let's continue with the initialization. [Dictation question omitted.]
+
+**AI progress**
+
+    [Private exchange omitted.]
+
+**AI progress**
+
+    [Private exchange omitted.] I’ve read the transcript through turn 9. I’ll use your confirmed wording, remove the private feedback and local paths, and check the exact files going into the first commit.
+
+**AI progress**
+
+    The staged files passed Git’s formatting checks. I’ll create the local setup commit, verify the committed transcript against the reviewed draft, and generate the publication review. Nothing will be pushed without your approval.
+
+**AI progress**
+
+    The review tool blocked publication because I placed the transcript links inside the privacy section. I’ll move them under a separate heading and run the review again. Your privacy choice stays the same.
+
+**AI**
+
+    [Private feedback omitted.]
+
+    ### Initialization — ready for review
+
+    | Item | Status |
+    |---|---|
+    | Code in Prose installation | Verified |
+    | Git identity | Configured |
+    | Setup transcript and timestamps | Reviewed |
+    | Private feedback | Excluded |
+    | TASK-0002 — General business goals | Queued |
+    | Local commits | Complete |
+
+    [Local review link omitted.]
+
+    The review covers nine files across two commits, ending at `8f02e6a`. The privacy checks passed.
+
+    I reviewed the project instructions, task records, complete outgoing transcript, timestamps, and relevant publication workflow sections.
+
+    **Do you approve the privacy review and authorize pushing these exact commits to `task/TASK-0001` in the public [logi-jasper repository](https://github.com/VanderploegAttila/logi-jasper)?**
+
+## Chat 1, turn 11
+
+2026-12-23T20:25:52Z to 2026-12-23T20:26:12Z (completed)
+
+**You**
+
+    Yeah, I approve the privacy review. Go ahead and push those two commits to task/TASK-0001.
+
+**AI progress**
+
+    I’ll verify the branch and both approved commits, push using the review digest, then check that GitHub reports the same commit.
+
+**AI**
+
+    Both approved commits were successfully pushed to [task/TASK-0001](https://github.com/VanderploegAttila/logi-jasper/tree/task/TASK-0001). GitHub’s commit matches the reviewed version exactly.
+
+    **Next step:** Rename `task/TASK-0001` to `main` on [GitHub’s branches page](https://github.com/VanderploegAttila/logi-jasper/branches).
+
+    Code in Prose assigns this first-publication step to the repository owner. No pull request is needed.
+
+    Once you've renamed it, I'll verify `main` and finish initialization.
+
+## Chat 1, turn 12
+
+2026-12-23T20:27:47Z to 2026-12-23T20:27:58Z (completed)
+
+**You**
+
+    Update your project's AGENTS.md so that enabled dictation correction also catches filler words, repetitions, stutters and false starts, even when my meaning is clear. Preserve my wording without paraphrasing and wait for confirmation before acting.
+
+**AI progress**
+
+    I’ll check the project’s `AGENTS.md` and Git state, then update the dictation rule and verify the diff.
+
+**AI**
+
+    Updated [AGENTS.md](../../AGENTS.md#L30).
+
+    Dictation correction is enabled and now covers:
+
+    - Filler words
+    - Unintended repetitions
+    - Stutters
+    - False starts
+    - Unclear wording
+
+    Even when your meaning is clear, I'll present the complete corrected input, preserve your wording without paraphrasing, and **wait for your confirmation before acting**.
+
+    The change is verified locally. It has not been committed or pushed.
+
+## Chat 1, turn 13
+
+2026-12-23T20:28:23Z to 2026-12-23T20:28:26Z (completed)
+
+**You**
+
+    Okay, this change will be added to the methodology. And when that is pulled in sometime in the future, we'll review this.
+
+    [Clarification omitted.]
+
+## Chat 1, turn 14
+
+2026-12-23T20:28:59Z to 2026-12-23T20:29:11Z (completed)
+
+**You**
+
+    I also want the yes and no buttons.
+
+**AI progress**
+
+    I’ll add Yes and No buttons to the project’s dictation instructions and verify the change. I’ll leave the local rule in place for review when the methodology update arrives.
+
+**AI**
+
+    Updated [AGENTS.md](../../AGENTS.md#L30).
+
+    Every proposed dictation correction will now include **Yes** and **No** buttons. I'll wait for your confirmation before acting.
+
+    I've also recorded that we'll review this local rule when the methodology update arrives.
+
+    The changes remain local and uncommitted.
