@@ -1,6 +1,8 @@
 # TASK-0001 — Chat 1
 
-Through turn 14.
+Through turn 15.
+
+Review note — The user clarified that feedback about the methodology belongs in the transcript. Turns 9 and 10 now include that discussion. Earlier statements about excluding it describe the original review.
 
 ## Chat 1, turn 1
 
@@ -225,11 +227,11 @@ Through turn 14.
 
 **You**
 
-    Yeah, use Attila Vanderploeg and my GitHub no-reply email address for this repository. [Private feedback omitted.]
+    Yeah, use Attila Vanderploeg and my GitHub no-reply email address for this repository. I'd like to add to the annoyances page that, even though you asked me whether I wanted dictation correction enabled and I said yes, you did not rephrase my previous input to remove the ums and ahs.
 
 **AI progress**
 
-    I’ll verify your GitHub account ID, configure the commit identity for this repository only, and check what Git will use. [Private exchange omitted.]
+    I’ll verify your GitHub account ID, configure the commit identity for this repository only, and check what Git will use. I’ll confirm the unclear dictation before adding the feedback.
 
 **AI**
 
@@ -238,7 +240,7 @@ Through turn 14.
     - **Name:** Attila Vanderploeg
     - **Email:** `31896879+VanderploegAttila@users.noreply.github.com`
 
-    [Private feedback and clarification omitted.]
+    [Dictation clarification omitted.]
 
 ## Chat 1, turn 10
 
@@ -246,15 +248,15 @@ Through turn 14.
 
 **You**
 
-    [Private feedback omitted.] Let's continue with the initialization. [Dictation question omitted.]
+    Add it to the annoyances page and let's continue with the initialization. Is a dictation working as intended?
 
 **AI progress**
 
-    [Private exchange omitted.]
+    I understood your question as “Is dictation working as intended?” The current rule only triggers when the meaning is unclear, so it missed the filler words you wanted removed. I’ll record your confirmed feedback privately and check the initialization steps for publication.
 
 **AI progress**
 
-    [Private exchange omitted.] I’ve read the transcript through turn 9. I’ll use your confirmed wording, remove the private feedback and local paths, and check the exact files going into the first commit.
+    I saved your note in [local path omitted] and verified that Git ignores it. I’ve read the transcript through turn 9. I’ll use your confirmed wording, remove the private feedback and local paths, and check the exact files going into the first commit.
 
 **AI progress**
 
@@ -266,7 +268,11 @@ Through turn 14.
 
 **AI**
 
-    [Private feedback omitted.]
+    ### Dictation
+
+    It's working partially. The current instructions require clarification when meaning is unclear, but they don't explicitly require removing filler words or smoothing out false starts.
+
+    I've recorded that limitation in your private annoyances page [local link omitted] and corrected the published transcript draft. The methodology itself remains unchanged.
 
     ### Initialization — ready for review
 
@@ -368,3 +374,42 @@ Through turn 14.
     I've also recorded that we'll review this local rule when the methodology update arrives.
 
     The changes remain local and uncommitted.
+
+## Chat 1, turn 15
+
+2026-12-23T20:30:08Z to 2026-12-23T20:31:48Z (completed)
+
+**You**
+
+    Commit those changes and give me a preflight.
+
+    [Clarification omitted.]
+
+**AI progress**
+
+    I’ll check the `AGENTS.md` diff and GitHub’s branches, then commit the confirmed changes and run the Code in Prose preflight. I won’t push anything.
+
+**AI progress**
+
+    The dictation changes are committed as `4025739`. GitHub still has only `task/TASK-0001`, so I’m comparing against its published tip, `8f02e6a`. I’ll keep the transcript and timestamp refresh in a separate commit so you can review it independently.
+
+**AI**
+
+    **Preflight passed.** Both commits are local and ready for review.
+
+    [Local review link omitted.]
+
+    | Commit | Changes |
+    |---|---|
+    | `4025739` | Dictation correction rules and Yes/No buttons |
+    | `ddb8cac` | Reviewed transcript and timestamps through turn 14 |
+
+    - Four files changed.
+    - Privacy review passed.
+    - Private feedback excluded.
+    - Working directory clean.
+    - Nothing pushed.
+
+    The comparison uses the published `task/TASK-0001` branch because `main` does not yet exist.
+
+    **Do you approve the privacy review and authorize pushing both commits to `task/TASK-0001`?**

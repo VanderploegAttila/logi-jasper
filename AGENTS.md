@@ -48,3 +48,9 @@ Turn dictation correction off immediately when asked.
 
 When a methodology update includes these dictation changes, review this
 section with the user before changing or removing it.
+
+## Transcript review
+
+Keep methodology feedback and requests to add items to the annoyances
+page in reviewed transcripts. Review the content for sensitive details
+as usual. Keep the local notes file itself out of Git.
