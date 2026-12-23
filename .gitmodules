@@ -1,0 +1,3 @@
+[submodule "methodology"]
+	path = methodology
+	url = https://github.com/VanderploegAttila/code-in-prose.git

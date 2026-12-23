@@ -1,0 +1,57 @@
+{
+  "task": "TASK-0001",
+  "chats": [
+    {
+      "chat": 1,
+      "throughTurn": 9,
+      "gaps": [],
+      "turns": [
+        {
+          "turn": 1,
+          "startedAt": "2026-12-22T21:47:11Z",
+          "completedAt": "2026-12-22T21:47:44Z"
+        },
+        {
+          "turn": 2,
+          "startedAt": "2026-12-23T20:12:35Z",
+          "completedAt": "2026-12-23T20:12:39Z"
+        },
+        {
+          "turn": 3,
+          "startedAt": "2026-12-23T20:12:57Z",
+          "completedAt": "2026-12-23T20:12:59Z"
+        },
+        {
+          "turn": 4,
+          "startedAt": "2026-12-23T20:13:15Z",
+          "completedAt": "2026-12-23T20:13:18Z"
+        },
+        {
+          "turn": 5,
+          "startedAt": "2026-12-23T20:13:41Z",
+          "completedAt": "2026-12-23T20:15:08Z"
+        },
+        {
+          "turn": 6,
+          "startedAt": "2026-12-23T20:15:13Z",
+          "completedAt": "2026-12-23T20:15:25Z"
+        },
+        {
+          "turn": 7,
+          "startedAt": "2026-12-23T20:15:53Z",
+          "completedAt": "2026-12-23T20:16:40Z"
+        },
+        {
+          "turn": 8,
+          "startedAt": "2026-12-23T20:17:41Z",
+          "completedAt": "2026-12-23T20:18:54Z"
+        },
+        {
+          "turn": 9,
+          "startedAt": "2026-12-23T20:19:28Z",
+          "completedAt": "2026-12-23T20:19:49Z"
+        }
+      ]
+    }
+  ]
+}
