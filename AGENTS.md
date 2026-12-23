@@ -29,6 +29,22 @@ directory. Treat the copy as read-only and keep it out of Git.
 
 ## Dictation
 
-When dictation is unclear, propose the complete intended wording and wait
-for confirmation before acting. If rejected, clarify the disputed part.
-Turn this check off immediately when asked.
+Dictation correction is enabled. Check for unclear wording, filler words,
+unintended repetitions, stutters and false starts, even when the meaning
+is clear.
+
+If any are present, show the complete proposed correction. Make only the
+necessary corrections and preserve the user's wording without paraphrasing.
+Keep intentional repetition and emphasis.
+
+For every proposed correction, use `request_user_input_async` to show the
+complete corrected text and ask "Is that correct?" with **Yes** and **No**
+buttons. If interactive choices are unavailable, ask the same question in
+chat. Wait for explicit confirmation before acting. A preselected option
+does not count. If the user says No, clarify the disputed part and present
+the revised wording for confirmation the same way.
+
+Turn dictation correction off immediately when asked.
+
+When a methodology update includes these dictation changes, review this
+section with the user before changing or removing it.
